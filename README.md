@@ -7,7 +7,7 @@ Copy to your local directory with "git clone https://github.com/TUIlmenauAMS/Mul
 
 ## Accompanying book
 
-<a href="MultimediaProgrammingbook.pdf"><img src="MultimediaProgrammingbook_titlepage.png" width="300" alt="Title page of the draft book Multimedia Programming by Gerald Schuller"></a>
+<a href="MultimediaProgrammingbook.pdf"><img src="MultimediaProgrammingbook_cover.jpg" width="300" alt="Cover of the draft book Multimedia Programming by Gerald Schuller"></a>
 
 A draft of the book **Multimedia Programming** by Gerald Schuller, accompanying this course, is now available here as a PDF (draft dated November 2, 2026). Feedback and corrections are welcome.
 
